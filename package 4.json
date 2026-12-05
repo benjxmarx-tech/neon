@@ -1,0 +1,9 @@
+{
+  "name": "neon-frontier-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor multiplayer do Neon Frontier TD 3D",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
